@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/calendarpulse-x402",
+  "description": "Zero-key global holidays (110+ countries), T+1/T+2 business-day solver & DST-safe exchange hours MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/calendarpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://calendar.psyverse.fun/mcp"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "calendarpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key global public holidays (110+ countries via Nager.Date), holiday-aware business days & T+1/T+2 settlement calculator, and DST-safe global market session hours via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "calendarpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "business-days",
+    "public-holidays",
+    "nager-date",
+    "market-hours",
+    "settlement-calendar",
+    "t-plus-1",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
