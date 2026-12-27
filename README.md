@@ -1,5 +1,7 @@
 # CalendarPulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-calendarpulse-x402-7ed2d31a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-calendarpulse-x402-7ed2d31a)
+
 Zero-API-key global public & bank holidays (110+ countries via Nager.Date v3), holiday-aware T+1/T+2 business-day solver, and DST-safe global market session hours via Base USDC x402 & MCP.
 
 - **Live:** https://calendar.psyverse.fun
